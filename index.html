@@ -32,11 +32,15 @@
  .stations section:nth-child(2) small{grid-area:status}
  .stations h3{min-height:2.9em}
 }
+.setupview #field{height:clamp(150px,27vh,330px)}#setup{margin:.5rem 0 .7rem;background:#f6f2e4;border:1px solid #d7caae;border-radius:10px;padding:.55rem .72rem}
+.unitrow,.topicrow{display:flex;align-items:center;gap:.45rem .7rem;flex-wrap:wrap}.unitrow b{font-size:.83rem;color:#446958}.unitrow select{font:inherit;color:#174e48;background:white;border:1px solid #b5b59d;border-radius:8px;padding:.32rem;min-height:44px}
+.topicrow{margin:.4rem 0}.topicrow label,.finegrid label{display:inline-flex;align-items:center;min-height:44px;gap:.28rem;cursor:pointer}.topicrow label{border:1px solid #c5c8af;background:#fffdf4;border-radius:7px;padding:.15rem .4rem}#setup input{width:20px;height:20px;accent-color:#24705a}#fine summary{cursor:pointer;font-weight:bold;min-height:44px;line-height:44px}.finegrid{display:grid;grid-template-columns:1fr 1fr;gap:.8rem}.finegrid>div>div{padding:.22rem;border-bottom:1px solid #d3ccb8}.finegrid small,#picknote:not(:empty){display:block}.finegrid small{color:#526558}#picknote{color:#9a501c}.finegrid{max-height:38vh;overflow:auto}
+@media(max-width:760px){.finegrid{grid-template-columns:1fr}.unitrow select{max-width:100%}.setupview #field{height:150px}}
 
 #field{background:#a1c7ca url("data:image/jpeg;base64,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") center/100% 100%} #boot{font-size:16px;padding:12px;color:#234337} #boot a{color:#175990}</style><body>
-<header><strong>⚑　数学前线</strong><span>四年级上册　·　多位数乘两位数</span><nav><button id="sound">音效：关</button><button id="pause">暂停</button><button id="full">全屏</button></nav></header>
+<header><strong>⚑　数学前线</strong><span id="courseTitle">四年级上册 · 单元对战</span><nav><button id="sound">音效：关</button><button id="pause">暂停</button><button id="full">全屏</button></nav></header>
 <main><div id="boot" role="status">正在加载游戏… <a href="?load=2" onclick="this.href=location.pathname+'?load='+Date.now()">重新加载</a></div><section id="field"><canvas id="stage" aria-label="横向攻城战场，蓝军从左向右进攻，红军从右向左进攻"></canvas><div class="hud"><div class="crest blue"><b>⚑　蓝方城门</b><output id="bh"></output><i><s id="bb"></s></i></div><strong id="clock">2:00</strong><div class="crest red"><b id="redName">红方城门 ⚑</b><output id="rh"></output><i><s id="rb"></s></i></div></div><span id="flash" aria-live="polite"></span></section>
-<section id="panel"><div class="topline"><b id="label"></b><span id="streak"></span></div><h1 id="title"></h1><div id="choices"></div><div class="foot"><span id="hint"></span><div id="draft"></div></div></section><section id="teamDesk" aria-label="两队答题区"></section></main><div id="modal" hidden></div>
+<section id="panel"><div class="topline"><b id="label"></b><span id="streak"></span></div><h1 id="title"></h1><div id="setup" hidden></div><div id="choices"></div><div class="foot"><span id="hint"></span><div id="draft"></div></div></section><section id="teamDesk" aria-label="两队答题区"></section></main><div id="modal" hidden></div>
 
 <script>const TYPES=[
  {id:'vanguard',name:'轻甲先锋',role:'快速冲锋',hp:6,atk:2,period:.78,speed:.084,siege:2},
@@ -105,8 +109,97 @@ function question(index,seed){
  return {title,answer:String(answer),opts,hint,ex};
 }
 
-let desks=[];
-function teamProblem(team,hard,n){
+// Four named templates per topic: two quick checks followed by two application problems.
+const UNITS=['万以上数的认识','角的度量','多位数乘两位数','加法模型和乘法模型','平行四边形和梯形','条形统计图','复习与关联'];
+const TOPICS=[];
+function topic(id,unit,name,labels,hint,make){TOPICS.push({id,unit,name,labels,hint,make});}
+const Q=(title,ans,unit='',options=null)=>({title,ans,unit,options});
+topic('place',1,'数位与组成',['辨认数位','组成大数','整理票数','还原编号'],'按万级、个级分组，再看每个数字所在的数位。',({a,b,c})=>[
+ Q('在 '+(a*10000+b*100+c)+' 中，万位上的数字是几？',a%10),Q(a+' 个万和 '+b+' 个一合起来是多少？',a*10000+b),
+ Q('展馆把票分成每叠一万张，已装 '+a+' 叠，另有 '+b+' 百张和 '+c+' 张，一共有多少张？',a*10000+b*100+c,'张'),
+ Q('货箱编号的万级是 '+a+'，个级是 '+(b*10+c)+'。完整编号是多少？',a*10000+b*10+c,'号')]);
+topic('units',1,'整万与整亿',['整万改写','亿和万换算','人口统计','仓库容量'],'一万是10000，一亿是一万个万。',({a,b,c})=>[
+ Q(a*10000+' 等于多少万？',a),Q(c+' 亿等于多少万？',c*10000),
+ Q('甲镇有 '+a+' 万人，乙镇比甲镇多 '+b+' 万人。两镇共有多少万人？',2*a+b,'万人'),
+ Q('每座种子库可存一千万粒。'+c*10+' 座这样的库合计可存多少亿粒？',c,'亿粒')]);
+topic('round',1,'比较与近似数',['比大小','四舍五入到万位','估计客流','比较藏书'],'取近似数时看千位；比较准确数时可分级计算。',({a,b,c})=>[
+ Q('哪个数更大？',a*10000+b*100+c+100,'',[a*10000+b*100+c,a*10000+b*100+c+100,a*10000+b*100+c-10,a*10000+b*100+c-100]),
+ Q((a*10000+c*1000+b)+' 四舍五入到万位，约多少万？',a+(c>=5?1:0)),
+ Q('两天分别接待 '+(a*10000+c*1000)+' 人和 '+(b*10000+2300)+' 人。分别取近似数到万位再相加，约多少万人？',a+(c>=5?1:0)+b,'万人'),
+ Q('甲馆藏书 '+(a*10000+b*100)+' 本，乙馆藏书 '+(a*10000-c*100)+' 本。甲馆多多少本？',(b+c)*100,'本')]);
+topic('turn',2,'直角、平角与周角',['直角倍数','周角等分','转向指令','旋转平台'],'一个直角是90°，一个平角是180°，一个周角是360°。',({c})=>[
+ Q(c+' 个直角的度数和是多少？',c*90),Q('周角平均分成 '+[2,3,4,6,8][c%5]+' 份，每份多少度？',360/[2,3,4,6,8][c%5]),
+ Q('机器人先向右转一个直角，又向右转 '+c*5+'°。它一共向右转了多少度？',90+c*5,'度'),
+ Q('转盘转完一周，先转过 '+(90+c*10)+'°，再转多少度才回到起点？',270-c*10,'度')]);
+topic('scale',2,'读量角器',['从零刻度读','两刻度求差','测打开角','检查读数'],'两条边在同一圈上的刻度之差就是角的度数。',({b,c})=>[
+ Q('沿同一圈读数，两边指向 0° 和 '+b*5+'°。角是多少度？',b*5),
+ Q('同圈两条边指向 '+c*5+'° 和 '+(c*5+b*5)+'°。夹角是多少度？',b*5),
+ Q('测剪刀张角时，两刃在同一圈上分别对着 '+b+'° 和 '+(b+c*8)+'°。剪刀张开多少度？',c*8,'度'),
+ Q('桥臂从量角器同圈 '+(b+c)+'° 处转到 '+(b+c+45)+'°，又同向转 '+c*3+'°。共转了多少度？',45+c*3,'度')]);
+topic('splitAngle',2,'角的分合',['补成直角','补成平角','折扇开合','拼角求缺口'],'先确定整体角，再减掉已经知道的部分。',({b,c})=>[
+ Q('一个直角被分成两个角，一个是 '+b*3+'°，另一个是多少度？',90-b*3),
+ Q('两角正好拼成平角，一个是 '+(90+c*5)+'°，另一个是多少度？',90-c*5),
+ Q('折扇原来张开 '+(b*3+20)+'°，又张开 '+c*4+'°。距离平角还差多少度？',160-b*3-c*4,'度'),
+ Q('一块平角模板分三部分，已知两部分是 '+b*2+'° 和 '+c*5+'°。第三部分是多少度？',180-b*2-c*5,'度')]);
+topic('partial',3,'拆分与部分积',['整十部分','个位部分','分批发货','漏记补单'],'把两位数拆成整十和个位，分别乘，再合起来。',({a,b,c})=>[
+ Q(a+' × '+(10+c)+'，先算 '+a+' × 10，还要加几个 '+a+'？',c),
+ Q('计算 '+a+' × '+(20+c)+'，用个位上的 '+c+' 乘，部分积是多少？',a*c),
+ Q('每车 '+a+' 箱，计划发 '+(10+c)+' 车，已发 10 车。剩下的车共装多少箱？',a*c,'箱'),
+ Q('每盒 '+a+' 张贴纸，订了 '+(20+c)+' 盒。账本只记了零头 '+c+' 盒，还应补记多少张？',a*20,'张')]);
+topic('product',3,'准确求积',['三位数乘两位数','末尾有零的乘法','整批配送','多日生产'],'总数量＝每份数量×份数。',({a,b,c})=>[
+ Q(a+' × '+b+' ＝ ？',a*b),Q(a+' × '+c*10+' ＝ ？',a*c*10),
+ Q('每箱 '+a+' 本书，一次送来 '+b+' 箱，学校共收到多少本？',a*b,'本'),
+ Q('车间每天加工 '+a+' 个零件，连续工作 '+b+' 天后又加工了 '+c+' 个。总共加工多少个？',a*b+c,'个')]);
+topic('estimate',3,'估算与验算',['按整百估算','按整十估算','估计备货','核对差额'],'按题目指定的数估算；求准确差额时使用准确值。',({a,b,c})=>[
+ Q('把 '+(200-c)+' 看成200，估算 '+(200-c)+' × '+b+'。',200*b),
+ Q('把 '+(20+c%4)+' 看成20，估算 '+a+' × '+(20+c%4)+'。',a*20),
+ Q('每车约装 '+(300-c)+' 箱，有 '+b+' 车。按每车300箱估计，共多少箱？',300*b,'箱'),
+ Q('每箱实际 '+(200-c)+' 件，仓管按每箱200件登记了 '+b+' 箱。一共多登记了多少件？',c*b,'件')]);
+topic('merge',4,'合并与求剩余',['两部分合计','由总数求部分','收支记录','求原有数量'],'画出原有、增加、减少的数量关系。',({a,b,c})=>[
+ Q('两筐分别有 '+a+' 个和 '+b+' 个，一共有多少个？',a+b),Q('甲乙共有 '+a+' 张票，甲有 '+b+' 张，乙有几张？',a-b),
+ Q('书架原有 '+a+' 本，借走 '+b+' 本，又归还 '+c+' 本，现在有多少本？',a-b+c,'本'),
+ Q('车上卸下 '+b+' 箱，再装上 '+c+' 箱后有 '+a+' 箱。最初有多少箱？',a+b-c,'箱')]);
+topic('equal',4,'等量分组与倍数',['相同加数','倍数关系','两队份数','扩种花圃'],'先找一份有多少，再找一共有几份。',({a,b,c})=>[
+ Q(b+' 个 '+c+' 相加是多少？',b*c),Q(a+' 的 '+c+' 倍是多少？',a*c),
+ Q('甲乙两队各有 '+b+' 人，每人领 '+c+' 枚徽章。两队一共领多少枚？',2*b*c,'枚'),
+ Q('第一片花圃有 '+a+' 株，第二片是它的 '+c+' 倍。两片一共有多少株？',a*(1+c),'株')]);
+topic('combine',4,'两步模型',['先合并再乘','先乘再加','购物结账','比较两批货'],'弄清哪部分有相同的份数，哪部分只出现一次。',({a,b,c})=>[
+ Q('每套有 '+b+' 件红积木和 '+c+' 件蓝积木，10 套共几件？',(b+c)*10),
+ Q(c+' 箱各 '+b+' 件，另有散货 '+a+' 件，总数是多少？',b*c+a),
+ Q('买 '+c+' 套画具，每套 '+b+' 元，另买一本 '+(b+1)+' 元的画册。一共多少元？',c*b+b+1,'元'),
+ Q('红布每卷 '+a+' 米，蓝布每卷 '+(a-b)+' 米，各买 '+c+' 卷。红布比蓝布多几米？',b*c,'米')]);
+topic('parallel',5,'平行与垂直',['平行间隔','垂直夹角','道路间距','木架横档'],'从第一条数到最后一条，间隔数比线条数少1。垂直相交成直角。',({a,b,c})=>[
+ Q(c+' 条平行线依次排开，相邻线之间有几个间隔？',c-1),
+ Q('两条直线垂直相交，其中 '+(1+c%4)+' 个直角的度数和是多少？',(1+c%4)*90),
+ Q('操场画了 '+(c+1)+' 条平行线，相邻线距离 '+b+' 厘米。两条最外侧线之间相距多少厘米？',c*b,'厘米'),
+ Q('相邻的平行横档相距 '+b+' 厘米，第一根到最后一根的垂直距离是 '+b*c+' 厘米。一共有多少根横档？',c+1,'根')]);
+topic('parallelogram',5,'平行四边形的边',['对边相等','相邻边求周长','围花坛','框架配边'],'平行四边形两组对边分别相等。',({a,b,c})=>[
+ Q('平行四边形一条边长 '+b+' 厘米，它的对边长几厘米？',b),
+ Q('平行四边形相邻边长 '+b+' 厘米和 '+c+' 厘米，周长是多少厘米？',2*(b+c)),
+ Q('平行四边形花坛两条邻边长 '+b+' 米和 '+c+' 米，沿四周围两圈绳，共用几米？',4*(b+c),'米'),
+ Q('平行四边形边框周长 '+2*(b+c)+' 厘米，一条边长 '+b+' 厘米，它的邻边长几厘米？',c,'厘米')]);
+topic('trapezoid',5,'梯形的底和腰',['两底之和','等腰梯形的腰','梯形边框','等腰护栏'],'梯形有两条底和两条腰；等腰梯形的两腰相等。',({a,b,c})=>[
+ Q('梯形上底 '+b+' 厘米，下底 '+(b+c)+' 厘米。两底共几厘米？',2*b+c),
+ Q('等腰梯形两条腰的总长为 '+2*b+' 厘米，一条腰长几厘米？',b),
+ Q('梯形装饰框两底长 '+b+' 和 '+(b+c)+' 厘米，两腰各 '+(c+3)+' 厘米。做一个框共需多少厘米材料？',2*b+3*c+6,'厘米'),
+ Q('等腰梯形护栏一周长 '+(4*b+c)+' 米，上底 '+b+' 米、下底 '+(b+c)+' 米。每条腰长多少米？',b,'米')]);
+topic('barread',6,'读刻度与条高',['由格数求数量','由数量求格数','图书借阅','补长条形'],'先读每格的数量，再看条形占多少格。',({a,b,c})=>[
+ Q('每格表示5箱，蓝队条形「'+'■'.repeat(c)+'」表示多少箱？',5*c),
+ Q('每格表示 '+b+' 人，'+c*b+' 人应画几格？',c),
+ Q('借阅统计图每格表示 '+b+' 本，上午的条形占 '+c+' 格。下午又借走 '+b+' 本，全天借出几本？',b*(c+1),'本'),
+ Q('每格 '+c+' 票的统计图原画了 '+b+' 格。补录 '+c*3+' 票后，这根条形应占几格？',b+3,'格')]);
+topic('barcompare',6,'比较条形差量',['相差几格','相差多少件','补齐库存','累计差额'],'先比较格数差，再乘每格表示的数量。',({a,b,c})=>[
+ Q('甲条形占 '+(c+2)+' 格，乙占 2 格，甲比乙多几格？',c),
+ Q('每格 '+b+' 件，两根条形相差 '+c+' 格，数量相差几件？',b*c),
+ Q('每格 '+b+' 箱。甲库条高 '+(c+4)+' 格，乙库条高 '+c+' 格。乙库要补多少箱才能一样多？',b*4,'箱'),
+ Q('周一甲队比乙队多 '+c+' 格，周二又多 2 格。每格 '+b+' 张，两天合计多几张？',(c+2)*b,'张')]);
+topic('barsum',6,'合计与推算',['合计货量','已知合计反推','三类汇总','反推条高'],'先统一图例，再用总量与部分的关系计算。',({a,b,c})=>[
+ Q('每格 '+c+' 本，两条形分别占 3 格和 4 格，共几本？',7*c),
+ Q('两类共 '+(b+3)*c+' 人，甲类有 '+b*c+' 人。乙类有几人？',3*c),
+ Q('每格 '+b+' 枚，三个班回收电池的条形分别占 2 格、3 格和 '+c+' 格。共回收多少枚？',(5+c)*b,'枚'),
+ Q('图上每格 '+b+' 件，两队共 '+(c+5)*b+' 件。甲队占 5 格，乙队应画几格？',c,'格')]);
+
+function originalTeamQuestion(team,hard,n,seed){
  const p=seed+team*13+n*17,a=112+p%74,k=12+(p%7),c=2+(p%3),d=20+p%36;
  if(!hard){
   const tens=10*(1+p%3),ones=2+p%6,qs=[
@@ -126,13 +219,84 @@ function teamProblem(team,hard,n){
  ];
  const [title,ans,hint,unit]=qs[n%qs.length];return {title,ans,hint,unit};
 }
+
+const reviewLabels=['拆分算式','选择乘法','整十部分积','近似积','补算遗漏','直接核算','乘十','十与几','整十口算','三位数翻倍','十箱合计','乘一百','运抵后卸货','两个营地','整捆和散装','未发车辆','等卷数差量'];
+topic('convoy',3,'综合货单',reviewLabels,'先明确每份数量和份数，再计算。',({h})=>reviewLabels.map((_,i)=>{
+ if(i<6){const q=question(i,h);return {...Q(q.title,q.answer,'',q.opts),hint:q.hint,ex:q.ex};}
+ const q=originalTeamQuestion(0,i>=12,i<12?i-6:i-12,h);
+ return {...Q(q.title,q.ans,q.unit||'',q.opts||null),hint:q.hint};
+}));
+TOPICS[TOPICS.length-1].quickCount=12;
+
+// A match captures its own pool. Editing the next match cannot affect an active one.
+const catalogue=TOPICS.flatMap(t=>t.labels.map((label,i)=>({id:t.id+'.'+i,topic:t,slot:i,hard:i>=(t.quickCount||2)?1:0,label})));
+let unitChoice=3,enabled=new Set(),matchPool=[[],[]],selectionNotice='';
+function scope(){return catalogue.filter(f=>unitChoice===7||f.topic.unit===unitChoice);}
+function chooseUnit(u){unitChoice=u;enabled=new Set(scope().map(f=>f.id));selectionNotice='';}
+chooseUnit(unitChoice);
+function pickPool(){return [0,1].map(h=>scope().filter(f=>f.hard===h&&enabled.has(f.id)));}
+function mix(x){x=Math.imul(x^(x>>>16),0x45d9f3b);x=Math.imul(x^(x>>>16),0x45d9f3b);return (x^(x>>>16))>>>0;}
+function dataFor(f,n,t,s){
+ const h=mix(s+Math.imul(n+1,239)+f.slot*131+f.topic.unit*1117),v=h+t*37;
+ return {a:112+v%82,b:12+(Math.floor(h/97)+t*5)%12,c:2+(Math.floor(h/313)+t*3)%8,h:v};
+}
+function buildItem(f,n,t,s){
+ const data=dataFor(f,n,t,s),item=f.topic.make(data)[f.slot],ans=item.ans;
+ let opts=item.options?item.options.slice():[ans,ans+1+data.c,ans+data.b+10,ans>=data.b?ans-data.b:ans+data.b+31];
+ const rotation=mix(data.h+f.slot)%opts.length;opts=opts.slice(rotation).concat(opts.slice(0,rotation));
+ return {...item,opts,topic:f.topic.name,template:f.id,hint:item.hint||f.topic.hint,ex:item.ex||f.topic.hint+' 答案是 '+ans+(item.unit||'')+'。'};
+}
+function nextItem(team,hard,n){
+ const list=matchPool[hard],turn=Math.floor(n/list.length),slot=(n+mix(seed+turn)%list.length)%list.length;
+ return buildItem(list[slot],n,team,seed);
+}
+function teamProblem(t,h,n){return nextItem(t,h,n);}
+function soloItem(n){
+ const mixed=matchPool.every(p=>p.length);
+ const hard=mixed?n%2:matchPool[0].length?0:1;
+ const item=nextItem(0,hard,mixed?Math.floor(n/2):n);
+ return {...item,answer:String(item.ans),opts:item.opts.map(String)};
+}
+function drawSetup(openFine=false){
+ const box=$('setup'), previous=box.querySelector('.finegrid'), scroll=openFine&&previous?previous.scrollTop:0;box.hidden=false;
+ const available=scope(),groups=TOPICS.filter(t=>available.some(f=>f.topic===t)),pool=pickPool();
+ const toggle=(attr,id,text,on)=>'<label><input type="checkbox" '+attr+'="'+id+'" '+(on?'checked':'')+'>'+text+'</label>';
+ box.innerHTML='<div class="unitrow"><label>本局单元 <select id="unitChoice">'+UNITS.map((u,i)=>'<option value="'+(i+1)+'" '+(unitChoice===i+1?'selected':'')+'>第'+'一二三四五六七'[i]+'单元 · '+u+'</option>').join('')+'</select></label><b>快答 '+pool[0].length+' 类　应用题 '+pool[1].length+' 类</b><span><button type="button" data-bulk="all">全选</button> <button type="button" data-bulk="none">清空</button></span></div><div class="topicrow">'+groups.map(t=>toggle('data-topic',t.id,(unitChoice===7?'第'+t.unit+'单元 · ':'')+t.name,available.filter(f=>f.topic===t).every(f=>enabled.has(f.id)))).join('')+'</div><details id="fine" '+(openFine?'open':'')+'><summary>细选题型和查看样题</summary><div class="finegrid">'+[0,1].map(h=>'<div><b>'+(h?'应用题 · 召唤巨龙':'快答题 · 普通援兵')+'</b>'+available.filter(f=>f.hard===h).map(f=>{const sample=buildItem(f,0,0,17);return '<div>'+toggle('data-template',f.id,f.label,enabled.has(f.id))+'<small>'+sample.title+'</small></div>';}).join('')+'</div>').join('')+'</div></details><small role="status" id="picknote">'+selectionNotice+'</small>';
+ box.querySelector('.finegrid').scrollTop=scroll;
+ box.querySelectorAll('[data-topic]').forEach(el=>{const members=available.filter(f=>f.topic.id===el.dataset.topic),count=members.filter(f=>enabled.has(f.id)).length;el.indeterminate=count>0&&count<members.length;});
+}
+function beginSelected(teams){
+ const pool=pickPool();if((teams&&pool.some(p=>!p.length))||pool.every(p=>!p.length)){
+ selectionNotice=teams?'双队对战请至少勾选一种快答和一种应用题。':'请至少勾选一种题型。';$('picknote').textContent=selectionNotice;return;
+ }
+ reset(teams);matchPool=pool;q=soloItem(0);$('setup').hidden=true;
+ document.getElementById('courseTitle').textContent='第'+'一二三四五六七'[unitChoice-1]+'单元 · '+UNITS[unitChoice-1];start();
+}
+document.addEventListener('change',e=>{
+ if(mode!=='ready')return;
+ const el=e.target;let affected;
+ if(el.id==='unitChoice'){chooseUnit(+el.value);drawSetup();return;}
+ if(el.dataset.topic)affected=scope().filter(f=>f.topic.id===el.dataset.topic);
+ else if(el.dataset.template)affected=scope().filter(f=>f.id===el.dataset.template);
+ else return;
+ affected.forEach(f=>el.checked?enabled.add(f.id):enabled.delete(f.id));selectionNotice='';drawSetup($('fine').open);
+});
+
+document.addEventListener('click',e=>{
+ const action=e.target.dataset.bulk;
+ if(mode!=='ready'||!action)return;
+ enabled=new Set(action==='all'?scope().map(f=>f.id):[]);
+ selectionNotice='';drawSetup($('fine').open);
+});
+
+let desks=[];
 function initDesks(){desks=Array.from({length:4},(_,id)=>({id,team:Math.floor(id/2),hard:id%2,n:0,value:'',wrong:[],msg:'',wait:0,errors:0}));}
 function teamName(t){return t?'红队':'蓝队';}
 function nextKind(s){return s.hard?3:[0,1,2][s.n%3];}
 function deskButton(s,op,v,label,disabled=false){return '<button data-box="'+s.id+'" data-op="'+op+'" data-value="'+v+'" '+(disabled?'disabled':'')+'>'+label+'</button>';}
 function paintBox(s){
  const box=$('box'+s.id),p=teamProblem(s.team,s.hard,s.n);
- const inputs=s.hard?'<output class="numout">'+(s.value||'输入答案')+' '+p.unit+'</output><div class="numkeys">'+['1','2','3','4','5','6','7','8','9','删','0','确认'].map(v=>deskButton(s,'digit',v,v)).join('')+'</div>':'<div class="fastopts">'+p.opts.map(v=>deskButton(s,'pick',v,v,s.wrong.includes(v))).join('')+'</div>';
+ const inputs=s.hard?'<output class="numout">'+(s.value||'输入答案')+' '+p.unit+'</output><div class="numkeys">'+['1','2','3','4','5','6','7','8','9','删','0','确认'].map(v=>deskButton(s,'digit',v,v)).join('')+'</div>':'<div class="fastopts">'+p.opts.map(v=>deskButton(s,'pick',v,v,s.wrong.includes(String(v)))).join('')+'</div>';
  box.innerHTML='<div class="boxtag">'+(s.hard?'应用题 · 召唤巨龙':'快答 · 派普通兵')+'</div><h3>'+p.title+'</h3>'+inputs+'<small role="status">'+(s.msg||'下一名：'+TYPES[nextKind(s)].name)+'</small>';
 }
 function paintTeams(){
@@ -144,13 +308,13 @@ function operate(el){
  if(mode!=='play'||!b.teams||!$('modal').hidden)return;
  const s=desks[Number(el.dataset.box)],v=el.dataset.value,p=teamProblem(s.team,s.hard,s.n);
  if(s.hard&&v!=='确认'){
-  if(v==='删')s.value=s.value.slice(0,-1);else if(s.value.length<6)s.value+=v;
+  if(v==='删')s.value=s.value.slice(0,-1);else if(s.value.length<12)s.value+=v;
   const out=$('box'+s.id).querySelector('.numout');out.textContent=(s.value||'输入答案')+' '+p.unit;return;
  }
  if(b.time<s.wait)return;
  if(s.hard&&!s.value){s.msg='先输入数量，再确认。';paintBox(s);return;}
- const value=Number(s.hard?s.value:v);
- if(value!==p.ans){s.errors++;s.wait=b.time+.45;s.msg=p.hint;if(s.hard)s.value='';else s.wrong.push(value);paintBox(s);return;}
+ const value=s.hard?String(Number(s.value)):String(v);
+ if(value!==String(p.ans)){s.errors++;s.wait=b.time+.45;s.msg=p.hint;if(s.hard)s.value='';else s.wrong.push(value);paintBox(s);return;}
  const k=nextKind(s);enlist(b,s.team,k);effect(b,s.team?.91:.09,s.hard?'巨龙升空':'援兵出城',s.team,'spawn');
  s.n++;s.wait=b.time+.25;s.value='';s.wrong=[];s.msg=TYPES[k].name+'已'+(s.hard?'升空':'出城')+'！';
  teamScore(s.team);paintBox(s);announce(teamName(s.team)+' · '+s.msg);tone(s.hard?810:610);
@@ -177,7 +341,7 @@ let b,mode='ready',q,index,seed,selected,streak,bonus,wrong,missed,blocked,noteU
 function tone(f,d=.09){if(muted)return;try{audioCtx=audioCtx||new AudioContext();if(audioCtx.state==='suspended')audioCtx.resume();const o=audioCtx.createOscillator(),g=audioCtx.createGain();o.type='triangle';o.frequency.setValueAtTime(f,audioCtx.currentTime);o.frequency.exponentialRampToValueAtTime(f*.7,audioCtx.currentTime+d);g.gain.setValueAtTime(.05,audioCtx.currentTime);g.gain.exponentialRampToValueAtTime(.001,audioCtx.currentTime+d);o.connect(g);g.connect(audioCtx.destination);o.start();o.stop(audioCtx.currentTime+d);}catch(e){}}
 function reset(teams=true){
  b=newBattle(teams);initDesks();enlist(b,0,1,.29);enlist(b,1,1,.71);enlist(b,0,0,.19);enlist(b,1,0,.81);
- mode='ready';index=0;seed=Math.floor(Math.random()*9871);selected=-1;streak=0;bonus=0;wrong=new Set();missed=[];blocked=0;noteUntil=0;$('modal').hidden=true;q=question(index,seed);paintPanel();syncHUD();$('flash').textContent='两军就位';last=0;
+ mode='ready';index=0;seed=Math.floor(Math.random()*9871);selected=-1;streak=0;bonus=0;wrong=new Set();missed=[];blocked=0;noteUntil=0;$('modal').hidden=true;q=null;paintPanel();syncHUD();$('flash').textContent='两军就位';last=0;
 }
 function announce(msg,seconds=3){$('flash').textContent=msg;noteUntil=b.time+seconds;}
 function syncHUD(){$('redName').textContent=b.teams?'红方城门 ⚑':'电脑 · 红方城门';for(let t=0;t<2;t++){const prefix=t?'r':'b';$(prefix+'h').textContent=b.gates[t]+' / '+b.capacity;$(prefix+'b').style.width=(100*b.gates[t]/b.capacity)+'%';}
@@ -186,8 +350,8 @@ function pickKind(){return selected<0?[0,2,1][index%3]:selected;}
 function draft(){return ['自动轮换',...TYPES.slice(0,3).map(u=>u.name)].map((n,i)=>'<button data-kind="'+(i-1)+'" class="'+(selected===i-1?'on':'')+'" aria-pressed="'+(selected===i-1)+'">'+n+'</button>').join('');}
 function paintPanel(){
  document.body.classList.toggle('teamplay',b.teams&&mode!=='ready');
- if(b.teams&&mode!=='ready'){paintTeams();return;}
- const ready=mode==='ready';$('label').textContent=ready?'多位数乘两位数 · 单元挑战':'第 '+(index+1)+' 题 · 答对即出兵';
+ if(b.teams&&mode!=='ready'){document.body.classList.remove('setupview');$('setup').hidden=true;paintTeams();return;}
+ const ready=mode==='ready';document.body.classList.toggle('setupview',ready);$('setup').hidden=!ready;if(ready){drawSetup();document.getElementById('courseTitle').textContent='四年级上册 · 单元对战';}$('label').textContent=ready?'四年级上册 · 赛前选题':'第 '+(index+1)+' 题 · 答对即出兵';
  $('streak').textContent=ready?'每队 2～3 人':'连续首答正确 '+streak+'　·　奖励援兵 '+bonus;
  $('title').textContent=ready?'双队分工 · 巨龙攻城战':q.title;
  $('choices').innerHTML=ready?'<button id="start" class="go readygo">开始双队对战　▶</button><button id="solo">单人练习 · 对电脑</button>':q.opts.map((v,i)=>'<button data-ans="'+i+'" class="'+(wrong.has(i)?'wrong':'')+'" '+(wrong.has(i)?'disabled':'')+'><i>'+('ABCD'[i])+'</i>'+v+'</button>').join('');
@@ -203,7 +367,7 @@ function answer(i){
  let extra=streak>0&&streak%3===0;
  if(extra){enlist(b,0,(k+1)%3,.09);bonus++;effect(b,.15,'连对三题',0,'spawn');}
  announce(extra?'连对三题！两名援兵出城':'答对了！'+TYPES[k].name+'出城');tone(extra?880:660);
- index++;q=question(index,seed);wrong=new Set();blocked=b.time+.22;paintPanel();
+ index++;q=soloItem(index);wrong=new Set();blocked=b.time+.22;paintPanel();
 }
 function pose(u){
  if(mode==='ready')return 8;
@@ -288,7 +452,7 @@ function pause(){if(mode!=='play')return;mode='pause';if(b.teams){teamPause();re
 document.addEventListener('click',e=>{const el=e.target.closest('button');if(!el||(!$('modal').hidden&&!$('modal').contains(el)))return;
  if(el.dataset.ans!==undefined)answer(Number(el.dataset.ans));
  else if(el.dataset.kind!==undefined&&mode==='play'){selected=Number(el.dataset.kind);paintPanel();}
- else switch(el.id){case 'solo':reset(false);start();break;case 'start':start();break;case 'pause':pause();break;case 'resume':$('modal').hidden=true;mode='play';last=0;break;case 'home':reset();break;case 'again':reset(b.teams);start();break;case 'full':if(document.fullscreenElement)document.exitFullscreen().catch(()=>{});else if(document.documentElement.requestFullscreen)document.documentElement.requestFullscreen().catch(()=>{});break;case 'sound':muted=!muted;el.textContent='音效：'+(muted?'关':'开');tone(540);break;}
+ else switch(el.id){case 'solo':beginSelected(false);break;case 'start':beginSelected(true);break;case 'pause':pause();break;case 'resume':$('modal').hidden=true;mode='play';last=0;break;case 'home':reset();break;case 'again':reset(b.teams);break;case 'full':if(document.fullscreenElement)document.exitFullscreen().catch(()=>{});else if(document.documentElement.requestFullscreen)document.documentElement.requestFullscreen().catch(()=>{});break;case 'sound':muted=!muted;el.textContent='音效：'+(muted?'关':'开');tone(540);break;}
 });
 document.addEventListener('visibilitychange',()=>{if(document.hidden)pause();});
 </script>
